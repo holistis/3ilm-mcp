@@ -1,5 +1,7 @@
 # 3ilm MCP Server
 
+[![holistis/3ilm-mcp MCP server](https://glama.ai/mcp/servers/holistis/3ilm-mcp/badges/score.svg)](https://glama.ai/mcp/servers/holistis/3ilm-mcp)
+
 MCP server exposing **3ilm**, a curated knowledge base of 1,032 smart contract vulnerability findings from 10 fully-reconciled [Sherlock](https://audits.sherlock.xyz) audit contests.
 
 Built for AI agents, security researchers, and audit tools that need structured data on which bug classes get paid, at what rates, and why.
